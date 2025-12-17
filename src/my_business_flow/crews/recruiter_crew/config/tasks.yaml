@@ -1,0 +1,17 @@
+screening_task:
+  description: >
+    Search online for candidates matching the {position} position.
+    Requirements: {requirements}
+    Use your search tools to find potential candidates on LinkedIn, job boards,
+    and professional networks. Analyze each candidate's qualifications.
+  expected_output: >
+    A list of potential candidates with their qualifications and contact info.
+  agent: cv_screener
+
+ranking_task:
+  description: >
+    Review the screened candidates and rank them based on how well
+    they match the job requirements for {position}.
+  expected_output: >
+    A ranked list of candidates with scores and justifications.
+  agent: ranking_analyst

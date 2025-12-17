@@ -1,0 +1,15 @@
+strategy_task:
+  description: >
+    Create a marketing strategy for {product}.
+    Target audience: {target_audience}
+  expected_output: >
+    A comprehensive marketing strategy with channels and messaging.
+  agent: content_strategist
+
+social_media_task:
+  description: >
+    Based on the marketing strategy, create a social media plan
+    for {product}.
+  expected_output: >
+    A detailed social media content calendar with post ideas.
+  agent: social_media_manager
